@@ -1,0 +1,10 @@
+Enter marks of 5 students: 78 85 92 64 88
+Total   = 407
+Average = 81.40
+Highest = 92
+Lowest  = 64
+
+Matrix Addition (A + B):
+  10  10  10
+  10  10  10
+  10  10  10

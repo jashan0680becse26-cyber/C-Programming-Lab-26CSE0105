@@ -1,0 +1,10 @@
+Enter your name: Jashan Thakur
+Enter your age: 18
+Enter marks in three subjects: 85 90 88
+
+------ STUDENT DETAILS ------
+Name         : Jashan Thakur
+Age          : 18
+Marks        : 85.00, 90.00, 88.00
+Total        : 263.00
+Percentage   : 87.67%

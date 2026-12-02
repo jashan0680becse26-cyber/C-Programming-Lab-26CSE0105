@@ -1,0 +1,17 @@
+Size of char          : 1 byte(s)
+Size of short         : 2 byte(s)
+Size of int           : 4 byte(s)
+Size of unsigned int  : 4 byte(s)
+Size of long          : 8 byte(s)
+Size of long long     : 8 byte(s)
+Size of float         : 4 byte(s)
+Size of double        : 8 byte(s)
+Size of long double   : 16 byte(s)
+
+Arithmetic with a = 17, b = 5
+a + b = 22
+a - b = 12
+a * b = 85
+a / b = 3
+a % b = 2
+a / b (float) = 3.40

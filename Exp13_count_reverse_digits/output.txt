@@ -1,0 +1,3 @@
+Enter a number: 12345
+Number of digits in 12345 = 5
+Reverse of 12345          = 54321

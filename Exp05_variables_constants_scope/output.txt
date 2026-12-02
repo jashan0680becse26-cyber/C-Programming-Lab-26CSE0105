@@ -1,0 +1,9 @@
+Age      : 18
+CGPA     : 8.75
+Grade    : A
+PI       : 3.14159
+Global   : 100
+
+Outer x  : 10
+Inner x  : 50
+Outer x again : 10

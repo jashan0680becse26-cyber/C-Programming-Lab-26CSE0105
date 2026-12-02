@@ -1,0 +1,11 @@
+Enter u: 10
+Enter a: 2
+Enter t: 5
+Enter b: 16
+Enter c: 2
+Enter p: 4
+
+(i)   V = u + at           = 20.00
+(ii)  S = ut + 1/2at^2     = 75.00
+(iii) T = 2a + sqrt(b) + 9c = 26.00
+(iv)  H = sqrt(b^2 + p^2)  = 16.49
