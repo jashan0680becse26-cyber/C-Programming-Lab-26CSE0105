@@ -6,7 +6,7 @@ Practical file programs for **Structured Programming Concepts (26CSE0105)**, Bat
 |---|---|
 | **Name** | Jashan Thakur |
 | **Roll No.** | 2610990680 |
-| **Semester** | 2nd, B.E. (CSE) |
+| **Semester** | 1st, B.E. (CSE) |
 | **University** | Chitkara University, Punjab, 140401, India |
 
 Each experiment folder contains the C source file, `output.txt`, `output.png` (output screenshot) and its own `README.md` with the Aim, Theory/Concept Used, Program and Output.
