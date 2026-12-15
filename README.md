@@ -47,17 +47,3 @@ Each experiment folder contains the C source file, `output.txt`, `output.png` (o
 | 30 | [Employees: Array of Structure and Array within Structure](Exp30_structure_employees/README.md) | [`structure_employees.c`](Exp30_structure_employees/structure_employees.c) | CO6 |
 | 31 | [Menu-Driven String Functions](Exp31_string_functions_menu/README.md) | [`string_functions_menu.c`](Exp31_string_functions_menu/string_functions_menu.c) | CO6 |
 
-## Setup: compile and run
-
-Install GCC (MinGW-w64 on Windows, or `sudo apt install build-essential` on Linux) or use Code::Blocks.
-
-```bash
-cd Exp01_hello_world
-gcc hello_world.c -o hello_world
-./hello_world          # on Windows: hello_world.exe
-```
-
-Programs that use `math.h` (Experiments 9 and 12) need the `-lm` flag, e.g. `gcc equations.c -o equations -lm`.
-
-## Compilation flow
-Source (.c) -> Preprocessor -> Compiler (assembly) -> Assembler (object .o) -> Linker -> Executable.
