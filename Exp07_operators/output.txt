@@ -1,0 +1,44 @@
+a = 12, b = 5
+
+--- Arithmetic ---
+a + b = 17
+a - b = 7
+a * b = 60
+a / b = 2
+a % b = 2
+
+--- Relational ---
+a == b : 0
+a != b : 1
+a >  b : 1
+a <  b : 0
+a >= b : 1
+a <= b : 0
+
+--- Logical ---
+(a>5 && b>10) : 0
+(a>5 || b>10) : 1
+!(a>5)        : 0
+
+--- Assignment ---
+c = a   -> 12
+c += b  -> 17
+c -= 2  -> 15
+c *= 2  -> 30
+c /= 4  -> 7
+c %= 3  -> 1
+
+--- Increment / Decrement ---
+c++ : 10
+c   : 11
+++c : 12
+c-- : 12
+--c : 10
+
+--- Bitwise ---
+a & b  = 4
+a | b  = 13
+a ^ b  = 9
+~a     = -13
+a << 1 = 24
+a >> 1 = 6

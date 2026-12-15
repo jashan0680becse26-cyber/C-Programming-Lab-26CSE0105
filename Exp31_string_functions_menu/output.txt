@@ -1,0 +1,62 @@
+Enter first string : Chitkara
+Enter second string: University
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 1
+Length of "Chitkara" = 8
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 2
+After strcpy, copy of first string = Chitkara
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 3
+After strcat = ChitkaraUniversity
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 4
+"Chitkara" is smaller than "University" (-18).
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 5
+Reverse of "Chitkara" = araktihC
+
+===== STRING MENU =====
+1. strlen
+2. strcpy
+3. strcat
+4. strcmp
+5. strrev
+6. Exit
+Enter your choice: 6
+Exiting program...

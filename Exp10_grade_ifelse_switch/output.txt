@@ -1,0 +1,4 @@
+Enter marks (0-100): 82
+Marks : 82
+Grade : B
+Remarks : Very Good

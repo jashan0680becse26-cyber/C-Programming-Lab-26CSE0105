@@ -1,0 +1,9 @@
+Enter name, roll no and marks of student 1: Aman 101 85.5
+Enter name, roll no and marks of student 2: Simran 102 91
+Enter name, roll no and marks of student 3: Rohit 103 78.25
+
+No.   Name         Roll No  Marks 
+---------------------------------
+1     Aman         101      85.50 
+2     Simran       102      91.00 
+3     Rohit        103      78.25 

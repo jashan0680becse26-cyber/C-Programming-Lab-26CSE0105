@@ -1,0 +1,9 @@
+Enter three numbers: 25 78 43
+Maximum of 25, 78 and 43 is 78
+
+--- Type Casting ---
+float 7.85 cast to int   : 7
+int 25 cast to float    : 25.00
+char 'A' cast to int    : 65
+int 100 cast to char     : d
+7 / 2 = 3, (float)7 / 2 = 3.50
